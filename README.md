@@ -24,10 +24,6 @@
   <img width="42%" src="https://readme-stats-theta-sepia.vercel.app/api/top-langs?username=danyllonascimento&theme=github_dark" alt="Linguagens mais usadas nos meus repositórios públicos">
 </p>
 
-### 📅 Atividade no último ano
-
-<img width="100%" src="https://ghchart.rshah.org/239aef/danyllonascimento" alt="Mapa das contribuições de Danyllo Nascimento no último ano">
-
 ### 🤝 Vamos conversar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/danyllo-nascimento-dev/)
