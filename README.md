@@ -1,45 +1,31 @@
-## Olá! Eu sou Danyllo Nascimento 👋
+# Olá, eu sou Danyllo Nascimento 👋
 
-- 🔭 Hoje atuo com dev mobile com o Framework Flutter e Flutterflow
-- 🔭 Hoje trabalho com front-end com php, html, css, javascript
-- 😄 Pronouns: ele/dele
+**Desenvolvedor Flutter e Dart Sênior · FlutterFlow · Android e iOS**
 
-<div align="center">
-  <a href="https://github.com/danyllonascimento">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=danyllonascimento&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=danyllonascimento&layout=compact&langs_count=7&theme=dark"/>
-</div>
-  
-  
-  
-<label>
-  <h2>Linguagens e Frameworks</h2>
-</label>  
-<div style="display: inline_block"><br>
-    <img align="center" alt="Dan-FlutterFlow" style="border-radius: 100px;" height="40" width="40" src="https://avatars.githubusercontent.com/u/74943865?s=200&v=4">
-  <img align="center" alt="Dan-Flutter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
-  <img align="center" alt="Dan-Dart" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg">
-  <img align="center" alt="Dan-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Dan-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Dan-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Dan-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Dan-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Dan-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="right" alt="Dan-pic" height="100" style="border-radius:2rem;" src="https://github.com/DanylloNascimento.png">
-</div>
-  
-  ##
- 
-<label>
-  <h2>Me encontre 👇👇👇</h2>
-</label>  
-<div>
-     <a href="https://www.linkedin.com/in/danyllo-nascimento-dev/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://api.whatsapp.com/send?phone=5588992588263" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/danyllo_nasciment0/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:pdanyllo.dev@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+Pronomes: ele/dele.
 
- 
-  ![Snake animation](https://github.com/rafaballerini/rafaballerini/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+Desenvolvo aplicativos mobile desde 2019 e trabalho com FlutterFlow desde 2023. Uso Dart para criar funcionalidades personalizadas, integrar APIs e implementar regras de negócio em aplicações web e mobile. Tenho experiência full stack com Xano e já trabalhei com Supabase e Firebase.
+
+## Tecnologias
+
+| Área | Tecnologias e competências |
+| --- | --- |
+| Mobile | Flutter, Dart, FlutterFlow, Android e iOS |
+| Código personalizado no FlutterFlow | Custom Functions, Custom Actions, Custom Widgets e integração de pacotes e plugins do pub.dev |
+| Backend e dados | Xano, Supabase, Firebase, APIs REST, autenticação e modelagem de dados |
+| Web | PHP, JavaScript, HTML e CSS |
+
+## Experiência profissional
+
+- **ATHLE Inovações Tecnológicas** · Desenvolvedor full stack com FlutterFlow e Flutter · fev–set/2026. Desenvolvi e mantive uma plataforma com FlutterFlow e Xano, com módulos de agendamento, pagamentos, eventos e mensageria.
+- **WITHNOCODE** · Desenvolvedor web e mobile com FlutterFlow · mai/2023–fev/2026. Desenvolvi aplicações com código personalizado em Dart, integração de APIs REST e implementação de autenticação e regras de negócio.
+- **CRT Sistemas** · Desenvolvedor mobile e web · nov/2021–dez/2022. Desenvolvi aplicativos Android e iOS com Flutter e atuei em projetos web com PHP, JavaScript, HTML e CSS.
+- **Projetos freelance** · Desenvolvedor Flutter · jul/2019–nov/2021. Desenvolvi aplicações mobile com Flutter.
+
+## Formação
+
+Bacharel em Ciência da Computação pela Faculdade Católica da Paraíba, 2022.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/danyllo-nascimento-dev/) · [E-mail](mailto:pdanyllo.dev@gmail.com) · [WhatsApp](https://api.whatsapp.com/send?phone=5588992588263) · [Instagram](https://www.instagram.com/danyllo_nasciment0/)
