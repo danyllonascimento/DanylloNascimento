@@ -26,6 +26,17 @@
 | Nov 2021 – dez 2022 | **CRT Sistemas** | Apps Android e iOS com Flutter e aplicações web com PHP e JavaScript. |
 | Jul 2019 – nov 2021 | **Freelance** | Aplicativos mobile com Flutter. |
 
+### 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img width="55%" src="https://readme-stats-theta-sepia.vercel.app/api/stats?username=danyllonascimento&theme=github_dark" alt="Estatísticas de Danyllo Nascimento no GitHub">
+  <img width="42%" src="https://readme-stats-theta-sepia.vercel.app/api/top-langs?username=danyllonascimento&theme=github_dark" alt="Linguagens mais usadas nos meus repositórios públicos">
+</p>
+
+### 🐍 Minhas contribuições
+
+![Cobrinha percorrendo meu calendário de contribuições](https://readme-stats-theta-sepia.vercel.app/api/snake?username=danyllonascimento&theme=github_dark)
+
 ### 🤝 Vamos conversar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/danyllo-nascimento-dev/)
