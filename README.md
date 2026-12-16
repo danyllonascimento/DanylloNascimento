@@ -17,15 +17,6 @@
 
 ![PHP](https://img.shields.io/badge/PHP-585D92?style=flat&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-343434?style=flat&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-B83D1C?style=flat&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-633399?style=flat&logo=css&logoColor=white)
 
-### 💼 Experiência
-
-| Período | Onde trabalhei | O que desenvolvi |
-| :--- | :--- | :--- |
-| Fev–set 2026 | **ATHLE Inovações Tecnológicas** | Módulos de agendamento, pagamentos, eventos e mensagens em uma plataforma com FlutterFlow e Xano. |
-| Mai 2023 – fev 2026 | **WITHNOCODE** | Aplicações web e mobile com FlutterFlow, componentes em Dart e integrações com APIs REST. |
-| Nov 2021 – dez 2022 | **CRT Sistemas** | Apps Android e iOS com Flutter e aplicações web com PHP e JavaScript. |
-| Jul 2019 – nov 2021 | **Freelance** | Aplicativos mobile com Flutter. |
-
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
